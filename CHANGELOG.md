@@ -6,4 +6,9 @@
 ## 31/05/2023
 ### Dependency
 * [Added] line_awesome_flutter (frontend icon)
+* [Added] Dio package for call API
+* [Added] Json serializable (for map json from backend)
+* [Added] Json annotation use with Json serialization
+* [Added] flutter_platform_alert (A simple plugin to present native alerts, for each platform)
+
 

@@ -10,5 +10,6 @@
 * [Added] Json serializable (for map json from backend)
 * [Added] Json annotation use with Json serialization
 * [Added] flutter_platform_alert (A simple plugin to present native alerts, for each platform)
+* [Added] flutter_native_splash (animation for splash page)
 
 

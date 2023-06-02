@@ -12,4 +12,8 @@
 * [Added] flutter_platform_alert (A simple plugin to present native alerts, for each platform)
 * [Added] flutter_native_splash (animation for splash page)
 
+## 02/06/2023
+### Dependency
+* [Added] Image_picker
+
 

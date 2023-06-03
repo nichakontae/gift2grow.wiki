@@ -16,4 +16,8 @@
 ### Dependency
 * [Added] Image_picker
 
+## 04/06/2023
+### Dependency
+* [Added] intl 0.18.1 use for DateFormat
+
 

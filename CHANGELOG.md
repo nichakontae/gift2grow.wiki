@@ -11,6 +11,8 @@
 * [Added] Json annotation use with JSON serialization
 * [Added] flutter_platform_alert (A simple plugin to present native alerts, for each platform)
 * [Added] flutter_native_splash (animation for splash page)
+* [Added] firebase_auth
+* [Added] firebase_core
 
 ## 02/06/2023
 ### Dependency

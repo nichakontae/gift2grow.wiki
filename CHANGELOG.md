@@ -19,5 +19,7 @@
 ## 04/06/2023
 ### Dependency
 * [Added] intl 0.18.1 use for DateFormat
+* [Added] build runner for json serializable
+* [Added] percent indicator for progress bar in Home page
 
 

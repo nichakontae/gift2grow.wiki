@@ -22,5 +22,7 @@
 * [Added] build runner for JSON serializable
 * [Added] percent indicator for the progress bar on Home page
 * [Added] share plus for sharing on Ranking page
+* [Added] path provider for share on Ranking page
+* [Added] screenshot for share on Ranking page
 
 

@@ -7,8 +7,8 @@
 ### Dependency
 * [Added] line_awesome_flutter (frontend icon)
 * [Added] Dio package for call API
-* [Added] Json serializable (for map json from backend)
-* [Added] Json annotation use with Json serialization
+* [Added] Json serializable (for map JSON from the backend)
+* [Added] Json annotation use with JSON serialization
 * [Added] flutter_platform_alert (A simple plugin to present native alerts, for each platform)
 * [Added] flutter_native_splash (animation for splash page)
 
@@ -19,7 +19,8 @@
 ## 04/06/2023
 ### Dependency
 * [Added] intl 0.18.1 use for DateFormat
-* [Added] build runner for json serializable
-* [Added] percent indicator for progress bar in Home page
+* [Added] build runner for JSON serializable
+* [Added] percent indicator for the progress bar on Home page
+* [Added] share plus for sharing on Ranking page
 
 

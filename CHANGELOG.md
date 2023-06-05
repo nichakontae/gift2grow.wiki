@@ -27,4 +27,9 @@
 * [Added] path provider for share on Ranking page
 * [Added] screenshot for share on Ranking page
 
+## 05/06/2023
+### Dependency
+* [Added] image gallery saver for save image into device
+* [Added] permission handler for handle permission when save image
+
 

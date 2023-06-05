@@ -32,4 +32,8 @@
 * [Added] image gallery saver for save image into device
 * [Added] permission handler for handle permission when save image
 
+## 06/06/2023
+## Dependency
+* [Added] URL launcher for share on social media
+
 

@@ -37,4 +37,8 @@
 * [Added] URL launcher for share on social media
 * [Added] social share
 
+## 07/06/2023
+## Dependency
+* [Added] flutter_social_content_share for share to Feed instagram
+
 

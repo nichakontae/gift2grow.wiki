@@ -35,5 +35,6 @@
 ## 06/06/2023
 ## Dependency
 * [Added] URL launcher for share on social media
+* [Added] social share
 
 

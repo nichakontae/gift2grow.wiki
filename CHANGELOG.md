@@ -40,5 +40,7 @@
 ## 07/06/2023
 ## Dependency
 * [Added] flutter_social_content_share for share to Feed instagram
+* [Added] facebook auth
+* [Removed] facebook auth
 
 

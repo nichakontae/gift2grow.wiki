@@ -42,5 +42,9 @@
 * [Added] flutter_social_content_share for share to Feed instagram
 * [Added] facebook auth
 * [Removed] facebook auth
+* [Removed] URL launcher
+* [Removed] social share
+* [Removed] flutter social content share
+
 
 

@@ -36,6 +36,7 @@
 ### Dependency
 * [Added] URL launcher for share on social media
 * [Added] social share
+* [Added] firebase cloud messaging
 
 ## 07/06/2023
 ### Dependency

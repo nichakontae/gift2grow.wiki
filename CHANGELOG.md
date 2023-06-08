@@ -33,18 +33,23 @@
 * [Added] permission handler for handle permission when save image
 
 ## 06/06/2023
-## Dependency
+### Dependency
 * [Added] URL launcher for share on social media
 * [Added] social share
 
 ## 07/06/2023
-## Dependency
+### Dependency
 * [Added] flutter_social_content_share for share to Feed instagram
 * [Added] facebook auth
 * [Removed] facebook auth
 * [Removed] URL launcher
 * [Removed] social share
 * [Removed] flutter social content share
+
+## 08/06/2023
+### Dependency
+* [Added] encrypt for encrypt and decrypt password
+
 
 
 

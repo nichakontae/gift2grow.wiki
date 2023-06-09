@@ -51,6 +51,10 @@
 ### Dependency
 * [Added] encrypt for encrypt and decrypt password
 
+## 09/06/2023
+### Dependency
+* [Added] drop shadow image for ranking page
+
 
 
 

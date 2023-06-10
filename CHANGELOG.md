@@ -55,6 +55,9 @@
 ### Dependency
 * [Added] drop shadow image for ranking page
 
+## 10/06/2023
+### Dependency 
+* [Added] simple shadow for ranking page
 
 
 
